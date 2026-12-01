@@ -87,7 +87,7 @@
 <br>
 
 ## 🎒 Образование
-
+[<img src="/diplom.png" width="280px" hspace="10px" alt="Диплом»">](https://github.com/Romanjkee07/Romanjkee07/blob/main/dip%20eng.png)
 
 <br>
 <br>
